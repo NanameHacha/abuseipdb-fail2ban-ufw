@@ -21,6 +21,11 @@ fail2ban-client reload &&
 fail2ban-client status abuseipdb-ssh
 ```
 
+## Check List
+```bash
+ipset list f2b-abuseipdb-ssh4
+ipset list f2b-abuseipdb-ssh6
+```
 
 ## The Number of IP Limitation
 
