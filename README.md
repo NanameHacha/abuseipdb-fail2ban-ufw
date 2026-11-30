@@ -1,9 +1,8 @@
 ## How to Install ##
 
-1. Install `ipset`.
+1. Install `ipset` and `python3`.
 ```bash
-apt update && sudo apt install ipset
-ipset --version
+apt update && sudo apt install ipset python3
 ```
 2. Install ipset config patch.
 ```bash
