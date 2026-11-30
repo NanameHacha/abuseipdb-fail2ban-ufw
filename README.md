@@ -11,9 +11,9 @@ patch --batch --forward --fuzz=0 --no-backup-if-mismatch -d / -p0 -i /path/to/yo
 chmod +x /etc/ufw/before.init &&
 ufw reload
 ```
-3. Drop `abuseipdb-ban.conf` into action config folder, such as `action.d`.
+3. Drop `abuseipdb-ban.conf` and `abuseipdb-retry.py` into action config folder, such as `action.d`.
 4. Put your configs to `abuseipdb-ssh.local.example`, then rename it to `abuseipdb-ssh.local`.
-5. Drop `abuseipdb-ssh.local` in jail config folder, such as `jail.d`.
+5. Drop `abuseipdb-ssh.local` and `zzz-abuseipdb-retry.local` in jail config folder, such as `jail.d`.
 6. Run commands below.
 ```bash
 fail2ban-client -t &&
