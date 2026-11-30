@@ -1,0 +1,11 @@
+[abuseipdb-ssh]
+enabled = true
+port = 22
+filter = sshd
+logpath = /var/log/auth.log
+maxretry = 1
+bantime = -1
+findtime = 600
+# The IPv4 addresses below already have an unrestricted UFW allow rule.
+ignoreip = 127.0.0.1/8 ::1 172.17.0.2 172.17.0.1 172.17.0.3 172.17.0.4 172.17.0.5 172.17.0.6 172.17.0.7 172.17.0.8 172.17.0.9 172.17.0.10 172.20.0.3 172.20.0.4
+action = abuseipdb-ban[_apikey="your_abuseipdb_api_key"]
