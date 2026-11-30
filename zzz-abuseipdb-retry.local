@@ -1,0 +1,2 @@
+[abuseipdb-ssh]
+ignorecommand = /usr/bin/python3 /etc/fail2ban/action.d/abuseipdb-retry.py ignore <ip> <restored>
