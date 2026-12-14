@@ -1,3 +1,6 @@
+> [!NOTE]
+> It has little practical value and is no longer maintained. Normally, ordinary counting is sufficient; if you need convenient management and storage, you can use ipset: https://github.com/NanameHacha/ipset-fail2ban-ufw
+
 ## How to Install ##
 
 1. Install `ipset` and `python3`.
